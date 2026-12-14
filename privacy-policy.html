@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Informativa sulla Privacy — Cassetto Garanzie</title>
+  <style>
+    :root {
+      --bg: #ECE6DA;
+      --surface: #F5F0E6;
+      --subtle: #E2DACA;
+      --border: #D5CCB9;
+      --text: #232620;
+      --muted: #5D6055;
+      --accent: #4B6351;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0E1013;
+        --surface: #171A1F;
+        --subtle: #22262E;
+        --border: #292E37;
+        --text: #EDEFF2;
+        --muted: #98A0AE;
+        --accent: #7FA6D6;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 32px 18px 64px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+    }
+    header {
+      margin-bottom: 24px;
+      padding: 0 4px;
+    }
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+    .meta {
+      margin: 0;
+      font-size: 14px;
+      color: var(--muted);
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px 24px;
+      margin-bottom: 18px;
+    }
+    .highlight {
+      background: var(--subtle);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 20px;
+      font-size: 15px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+    p {
+      margin: 0 0 12px;
+      color: var(--text);
+      font-size: 15px;
+    }
+    p:last-child, ul:last-child {
+      margin-bottom: 0;
+    }
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 8px;
+      font-size: 15px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    footer {
+      text-align: center;
+      margin-top: 28px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="eyebrow">Cassetto Garanzie</div>
+      <h1>Informativa sulla Privacy</h1>
+      <p class="meta">Ultimo aggiornamento: Dicembre 2026</p>
+    </header>
+
+    <section class="card">
+      <div class="highlight">
+        <strong>In breve:</strong> Cassetto Garanzie funziona al <strong>100% offline</strong>.
+        L'app non richiede account, non contiene pubblicit&agrave;, non integra strumenti di
+        tracciamento o analisi e non possiede nemmeno il permesso di accesso a Internet.
+        Tutti i tuoi dati restano esclusivamente sul tuo dispositivo.
+      </div>
+
+      <h2>1. Nessuna raccolta di dati personali</h2>
+      <p>
+        Cassetto Garanzie non raccoglie, non trasmette e non condivide con lo sviluppatore o
+        con terze parti alcun dato personale, tecnico o di utilizzo. Non vengono utilizzati
+        server remoti, servizi cloud, SDK pubblicitari o sistemi di analytics.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>2. Archiviazione esclusivamente locale</h2>
+      <p>
+        Tutte le informazioni inserite nell'app &mdash; nomi dei prodotti, date di acquisto e
+        scadenza, prezzi, negozi, numeri di serie, note, foto di scontrini o prodotti e fatture
+        PDF &mdash; sono salvate unicamente nella memoria privata del dispositivo.
+      </p>
+      <p>
+        Il backup automatico su cloud di Android &egrave; disattivato per l'app, cos&igrave; che
+        i tuoi documenti non vengano mai caricati automaticamente su server esterni.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>3. Permessi del dispositivo</h2>
+      <ul>
+        <li>
+          <strong>Fotocamera (facoltativo):</strong> utilizzata esclusivamente quando scegli di
+          fotografare uno scontrino, fotografare un prodotto o scansionare un codice a barre / QR
+          per compilare il numero di serie. Il riconoscimento testo (OCR) per data e importo e la
+          lettura dei codici a barre avvengono interamente in locale sul dispositivo (con i servizi
+          di telemetria ML Kit disattivati), senza inviare immagini o dati online.
+        </li>
+        <li>
+          <strong>Notifiche (facoltativo):</strong> utilizzate esclusivamente per inviare
+          promemoria locali prima della scadenza di garanzie, estensioni e finestre di reso.
+        </li>
+        <li>
+          <strong>Blocco biometrico (facoltativo):</strong> l'autenticazione tramite impronta,
+          volto o PIN &egrave; gestita direttamente dal sistema operativo Android. L'app riceve
+          solo l'esito dello sblocco e non accede mai ai tuoi dati biometrici.
+        </li>
+        <li>
+          <strong>Foto e documenti:</strong> per selezionare immagini dalla galleria o allegare
+          fatture PDF l'app usa i selettori di sistema Android (Photo Picker e Storage Access
+          Framework), accedendo solo ai singoli file scelti da te.
+        </li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>4. Esportazione e condivisione volontaria</h2>
+      <p>
+        Quando scegli di esportare un backup ZIP (contenente dati, foglio Excel, report PDF
+        annuali e allegati), condividere una scheda PDF di assistenza o aggiungere una scadenza
+        al calendario del telefono, l'operazione &egrave; avviata manualmente da te tramite le
+        funzioni standard di Android e resta sotto il tuo esclusivo controllo.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>5. Eliminazione dei dati</h2>
+      <p>
+        Puoi eliminare singole garanzie in qualsiasi momento (spostandole nel Cestino locale e
+        rimuovendole definitivamente) oppure disinstallare l'app per rimuovere integralmente il
+        database e tutti gli allegati dal dispositivo.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>6. Natura informativa e validit&agrave; dei documenti</h2>
+      <p>
+        Cassetto Garanzie &egrave; uno strumento personale di archiviazione e promemoria delle
+        scadenze. I riepiloghi, i fogli Excel e i file PDF generati dall'app hanno valore
+        esclusivamente informativo e organizzativo: non hanno validit&agrave; fiscale, legale o
+        contabile e non sostituiscono scontrini, fatture elettroniche o ricevute originali emesse
+        da venditori, produttori o piattaforme terze.
+      </p>
+      <p>
+        Conserva sempre i documenti originali richiesti per l'esercizio della garanzia, del reso o
+        per qualsiasi adempimento fiscale.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>7. Contatti</h2>
+      <p>
+        Per domande o chiarimenti relativi a questa informativa sulla privacy puoi contattare lo
+        sviluppatore all'indirizzo email indicato nella scheda Google Play dell'app:
+        <br />
+        <a href="mailto:santoferraraandrea@gmail.com">santoferraraandrea@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      Cassetto Garanzie &mdash; Archivio personale offline per garanzie e scontrini
+    </footer>
+  </main>
+</body>
+</html>
